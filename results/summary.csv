@@ -1,0 +1,5 @@
+﻿file;method;frame_ms;threshold;order;recognized;expected;correct;extra;snr_before_db;snr_after_db;time_ms
+dtmf_clean.wav;goertzel;20.0;0.3;4;12345678900;12345678900;11 из 11;0;;30.11;4.97
+dtmf_snr00.wav;goertzel;20.0;0.3;4;12345678900;12345678900;11 из 11;0;0.0;5.55;3.89
+dtmf_snr10.wav;goertzel;20.0;0.3;4;12345678900;12345678900;11 из 11;0;10.0;15.45;3.66
+dtmf_snr20.wav;goertzel;20.0;0.3;4;12345678900;12345678900;11 из 11;0;20.0;24.12;3.64
